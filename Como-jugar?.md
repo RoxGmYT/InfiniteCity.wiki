@@ -1,0 +1,1 @@
+Para jugar, tienes que hacer RP, ser soldado, etc, el mapa se mejorara el 21 de julio **ATENCIÓN,ESTO ES OFICIAL**
